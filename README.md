@@ -56,3 +56,6 @@ Production-style ATS Resume Scorer platform with authentication, resume upload/p
 
 - fixing the Dashboard UI and some skill Analytics
 -Update will be on thursday
+
+
+soon will be add some features
